@@ -1,0 +1,43 @@
+:root{
+  --bg:#f7fafc;
+  --card:#fff;
+  --muted:#6b7280;
+  --accent:#4f46e5;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:#0f172a}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.header{background:linear-gradient(90deg,#4f46e5,#7c3aed);color:white;padding:18px 0}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:20px;font-weight:600}
+.nav{display:flex;gap:16px;opacity:0.95}
+.nav span{cursor:default}
+
+.main{padding:24px 0}
+.intro{display:flex;flex-direction:column;gap:12px;background:var(--card);padding:18px;border-radius:8px;box-shadow:0 1px 4px rgba(2,6,23,0.05)}
+@media(min-width:768px){.intro{flex-direction:row;align-items:center;justify-content:space-between}}
+
+.searchbar{display:flex;gap:8px}
+.searchbar input{flex:1;padding:10px;border-radius:6px;border:1px solid #e6e9ef}
+.searchbar button{padding:10px 12px;border-radius:6px;border:1px solid #e6e9ef;background:#eef2ff;cursor:pointer}
+
+.list-section{margin-top:18px}
+
+.grid{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1024px){.grid{grid-template-columns:repeat(3,1fr)}}
+
+.card{background:var(--card);padding:14px;border-radius:8px;border:1px solid #e6e9ef;box-shadow:0 1px 2px rgba(2,6,23,0.03)}
+.card-title{font-weight:600;margin:0 0 6px}
+.card-sub{margin:0;color:var(--muted);font-size:13px}
+.card-footer{display:flex;align-items:center;justify-content:space-between;margin-top:14px}
+.status{font-weight:600;font-size:13px}
+.status.avail{color:green}
+.status.taken{color:#dc2626}
+.card button{padding:8px 10px;border-radius:6px;border:0;background:var(--accent);color:white;cursor:pointer}
+.card button[disabled]{opacity:0.6;cursor:not-allowed}
+
+.center{text-align:center;padding:24px}
+.message{margin-bottom:12px;color:#3730a3}
+
+.footer{text-align:center;padding:20px;margin-top:24px;color:var(--muted);font-size:13px}

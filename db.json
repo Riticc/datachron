@@ -1,0 +1,9 @@
+{
+  "books": [
+    { "id": 1, "title": "Clean Code", "author": "Robert C. Martin", "available": true },
+    { "id": 2, "title": "The Pragmatic Programmer", "author": "Andrew Hunt & David Thomas", "available": true },
+    { "id": 3, "title": "You Don't Know JS (Up & Going)", "author": "Kyle Simpson", "available": true },
+    { "id": 4, "title": "Introduction to Algorithms", "author": "Cormen, Leiserson, Rivest, Stein", "available": false },
+    { "id": 5, "title": "Design Patterns", "author": "Erich Gamma et al.", "available": true }
+  ]
+}
